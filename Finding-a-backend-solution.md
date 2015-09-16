@@ -19,4 +19,4 @@
 - online services
   - such as https://www.firebase.com/
 - no backend services
-  - input might be here http://nobackend.org/
+  - input might be here http://nobackend.org/solutions.html
