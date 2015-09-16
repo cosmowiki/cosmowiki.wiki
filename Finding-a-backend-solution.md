@@ -16,3 +16,7 @@
   - [pro] wide spread
   - [con] (i think) we would need to learn ruby :)
 - php ... which options do we have here? I am out of PHP for too long
+- online services
+  - such as https://www.firebase.com/
+- no backend services
+  - input might be here http://nobackend.org/
