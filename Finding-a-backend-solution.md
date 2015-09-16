@@ -9,12 +9,12 @@
 
 # Possible tools
 - [django](djangoproject.com): requires python knowledge
-  - [pro] has awesome and easy and ready to use admin backend
-  - [con] not as simple to install and maintain (but not hard either)
-  - [pro] there are providers that have django preinstalled, besides many there is appengine
+  - pro: has awesome and easy and ready to use admin backend
+  - con: not as simple to install and maintain (but not hard either)
+  - pro: there are providers that have django preinstalled, besides many there is appengine
 - [ruby on rails](http://rubyonrails.org/)
-  - [pro] wide spread
-  - [con] (i think) we would need to learn ruby :)
+  - pro: wide spread
+  - con: (i think) we would need to learn ruby :)
 - php ... which options do we have here? I am out of PHP for too long
 - online services
   - such as https://www.firebase.com/
