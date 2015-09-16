@@ -20,3 +20,4 @@
   - such as https://www.firebase.com/
 - no backend services
   - input might be here http://nobackend.org/solutions.html
+  - I (Wolfram) once tried out http://deployd.com/ but it seems to be discontinued kinda and is based on mongo, which imho misses the relational point that our data might have (though we can also mix DB styles, of course)
