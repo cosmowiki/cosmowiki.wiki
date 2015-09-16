@@ -8,11 +8,11 @@
 - top priority I see would be an easy to use admin backend, for maintaining the data properly (and not in some phpmyadmin kinda tool) ... I think Holger would VERY much appreciate this
 
 # Possible tools
-- django: requires python knowledge
+- [django](djangoproject.com): requires python knowledge
   - [pro] has awesome and easy and ready to use admin backend
   - [con] not as simple to install and maintain (but not hard either)
   - [pro] there are providers that have django preinstalled, besides many there is appengine
-- ruby on rails
+- [ruby on rails](http://rubyonrails.org/)
   - [pro] wide spread
   - [con] (i think) we would need to learn ruby :)
 - php ... which options do we have here? I am out of PHP for too long
